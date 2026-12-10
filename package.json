@@ -1,6 +1,6 @@
 {
   "name": "horarios-api",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "API para el servicio de Horarios CUCEI",
   "main": "dist/server.js",
   "scripts": {
@@ -32,9 +32,5 @@
     "@types/node": "^25.4.0",
     "tsx": "^4.21.1",
     "typescript": "^5.9.3"
-  },
-  "engines": {
-    "node": "^22.0.0"
-  },
-  "packageManager": "pnpm@10.33.4"
+  }
 }
