@@ -1,6 +1,6 @@
 export default {
   APP_PORT: process.env.PORT || 3000,
-  APP_VERSION: "1.0.2",
+  APP_VERSION: "1.0.4",
   APP_SITE: process.env.APP_SITE,
   APP_NAME: process.env.APP_NAME,
   APP_DESCRIPTION: process.env.APP_DESCRIPTION,

@@ -1,6 +1,6 @@
 {
   "name": "horarios-api",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "API para el servicio de Horarios CUCEI",
   "main": "dist/server.js",
   "scripts": {
@@ -20,9 +20,9 @@
   "homepage": "https://github.com/cucei-dev/horarios-api#readme",
   "dependencies": {
     "cors": "^2.8.6",
-    "express": "^5.2.1",
+    "express": "^5.3.0",
     "mongoose": "^9.13.3",
-    "morgan": "^1.10.1"
+    "morgan": "^1.12.1"
   },
   "type": "module",
   "devDependencies": {
