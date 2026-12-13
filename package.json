@@ -1,6 +1,6 @@
 {
   "name": "horarios-api",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "API para el servicio de Horarios CUCEI",
   "main": "dist/server.js",
   "scripts": {
